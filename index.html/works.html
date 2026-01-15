@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <title>毛毛｜屌炸天作品展覽</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-gradient">
+
+<header class="site-header glass">
+  <nav class="top-nav">
+    <a class="logo" href="index.html">MPZ</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="works.html" class="active">Works</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-intro">
+    <h1 class="title-pop">作品集</h1>
+    <p>點擊作品卡片！作品就會顯示出色彩與小動畫啦！！</p>
+  </section>
+
+  <section class="works-grid">
+    <!-- Work 1 -->
+    <article class="work-card clickable">
+      <div class="work-media">
+        <picture>
+          <source srcset="文字名字.png">
+          <source srcset="文字名字.png" media="(max-width: 799px)">
+          <img src="文字名字.png" alt="文字設計" />
+        </picture>
+      </div>
+      <div class="work-info">
+        <h3>文字設計</h3>
+        <p>以圓弧流線型加高彩度建立鮮明的文字</p>
+      </div>
+    </article>
+
+    <!-- Work 2 -->
+    <article class="work-card clickable">
+      <div class="work-media">
+        <picture>
+          <source srcset="IMG_8142.JPG" media="(min-width: 800px)">
+          <source srcset="IMG_8142.JPG" media="(max-width: 799px)">
+          <img src="IMG_8142.JPG" alt="隨手拍拍" />
+        </picture>
+      </div>
+      <div class="work-info">
+        <h3>！！超級摯愛的麻吉！！</h3>
+        <p>~嘿嘿超級愛她~</p>
+      </div>
+    </article>
+
+    <!-- Work 3 -->
+    <article class="work-card clickable">
+      <div class="work-media">
+        <picture>
+          <source srcset="7eb2fffb-a60d-4b25-93d3-638018ccb756.jpg" media="(min-width: 800px)">
+          <source srcset="7eb2fffb-a60d-4b25-93d3-638018ccb756.jpg" media="(max-width: 799px)">
+          <img src="7eb2fffb-a60d-4b25-93d3-638018ccb756.jpg" alt="隨手拍" />
+        </picture>
+      </div>
+      <div class="work-info">
+        <h3>隨手拍拍</h3>
+        <p>路上看到很有趣就拍下來了！！</p>
+      </div>
+    </article>
+
+    <!-- Work 4 -->
+    <article class="work-card clickable">
+      <div class="work-media">
+        <picture>
+          <source srcset="超酷樂團宣傳 屌炸天.jpg" media="(min-width: 800px)">
+          <source srcset="超酷樂團宣傳 屌炸天.jpg" media="(max-width: 799px)">
+          <img src="超酷樂團宣傳 屌炸天.jpg" alt="作品四" />
+        </picture>
+      </div>
+      <div class="work-info">
+        <h3>樂團選拔宣傳排版</h3>
+        <p>排版以滿版化來表現主題張力與生動！！</p>
+      </div>
+    </article>
+
+    <!-- Work 5 -->
+    <article class="work-card clickable">
+      <div class="work-media">
+        <picture>
+          <source srcset="D12370051 場景概念美術 Concept Scene (1).png" media="(min-width: 800px)">
+          <source srcset="D12370051 場景概念美術 Concept Scene (1).png" media="(max-width: 799px)">
+          <img src="D12370051 場景概念美術 Concept Scene (1).png" alt="作品五" />
+        </picture>
+      </div>
+      <div class="work-info">
+        <h3>聖誕節視覺設計</h3>
+        <p>豐富聖誕素材讓人感受滿滿的聖誕氣氛~</p>
+      </div>
+    </article>
+
+    <!-- Work 6 -->
+    <article class="work-card clickable">
+      <div class="work-media">
+        <picture>
+          <source srcset="比賽海洋.jpg" media="(min-width: 800px)">
+          <source srcset="比賽海洋.jpg" media="(max-width: 799px)">
+          <img src="比賽海洋.jpg" alt="作品六" />
+        </picture>
+      </div>
+      <div class="work-info">
+        <h3>平面設計</h3>
+        <p>！！用厚塗方式滿版畫！！</p>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <th>© 2026 最華麗毛毛網頁</th>
+</footer>
+
+<script>
+  // 點擊作品卡片才啟動彩色與動畫
+  document.querySelectorAll('.work-card.clickable').forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('active'); // 切換彩色與動畫
+    });
+  });
+</script>
+</body>
+</html>

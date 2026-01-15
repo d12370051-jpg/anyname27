@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <title>毛毛｜溫暖主畫面</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-gradient">
+
+<header class="site-header glass">
+  <nav class="top-nav">
+    <a class="logo" href="index.html">回到溫暖</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">溫暖主畫面</a></li>
+      <li><a href="works.html">屌炸天作品展覽</a></li>
+      <li><a href="about.html">關於毛毛</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="title-pop">小廢物天地</h1>
+      <p class="subtitle">毛毛，愛睡覺、吃飯、打遊戲、騷擾麻吉</p>
+      <div class="hero-actions">
+        <a href="works.html" class="btn btn-primary ripple">屌炸天作品展覽中心</a>
+        <a href="about.html" class="btn btn-ghost">關於毛毛</a>
+      </div>
+    </div>
+    <div class="hero-media float-card">
+      <picture>
+        <source srcset="可可豆.png" media="(min-width: 800px)">
+        <source srcset="可可豆.png" media="(min-width: 400px)">
+        <img src="可可豆.png" alt="可愛小插畫" class="hero-img">
+      </picture>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card hover-lift">
+      <h3>平面設計</h3>
+      <p>文字設計、海報、版面設計，超屌設計一眼愛上</p>
+    </div>
+    <div class="feature-card hover-lift">
+      <h3>攝影</h3>
+      <p>隨便拍都好看因為麻吉很給力</p>
+    </div>
+    <div class="feature-card hover-lift">
+      <h3>插畫設計</h3>
+      <p>小插畫是無法打敗我的！</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <th>© 2026 最華麗毛毛網頁</th>
+</footer>
+
+<script>
+  // Ripple click effect for buttons
+  document.querySelectorAll('.ripple').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      const circle = document.createElement('span');
+      circle.classList.add('ripple-circle');
+      const rect = this.getBoundingClientRect();
+      circle.style.left = (e.clientX - rect.left) + 'px';
+      circle.style.top = (e.clientY - rect.top) + 'px';
+      this.appendChild(circle);
+      setTimeout(() => circle.remove(), 600);
+    });
+  });
+</script>
+</body>
+</html>
